@@ -1,6 +1,5 @@
 # 🚀 Agency AI - Modern Agency Portfolio
 
-![Agency AI Banner](https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=2564&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D)
 
 > **"Where Innovation Meets Design."**  
 > A stunning, high-performance, and fully interactive portfolio website designed for modern digital agencies.
